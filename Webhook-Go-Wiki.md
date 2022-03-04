@@ -1,4 +1,3 @@
-# Webhook Go Wiki
 Welcome to the Webhook Go Wiki
 
 Webhook Go is a port of the [puppet_webhook](https://github.com/voxpupuli/puppet_webhook) Sinatra API server to Go.
