@@ -1,5 +1,3 @@
-## Installation
-
 ### Pre-Built Binaries
 
 #### Linux
@@ -12,3 +10,7 @@
 #### Windows
 
 TBD
+
+### Packaging
+
+Once this becomes GA, there will be packages built for Docker, RPM, DEB, and WinGet. Brew and Snap will be evaluated based on user demand.
